@@ -1,0 +1,8 @@
+def countdown(n):
+    if n<10:
+        print(n)
+        countdown(n + 1)
+
+countdown(0)
+
+
