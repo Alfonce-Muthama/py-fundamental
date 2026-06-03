@@ -44,3 +44,4 @@ class Students:
 
 
 class Checklist(Students):
+    pass

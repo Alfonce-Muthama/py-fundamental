@@ -57,9 +57,9 @@ while True:
     elif choice == "2":
         my_class.display_students()
 
-    elif choice == "3":
-        print("Program ended.")
-        break
+    elif choice == "3":1
+    print("Program ended.")
+    break
 
-    else:
+else:
         print("Invalid choice. Try again.")

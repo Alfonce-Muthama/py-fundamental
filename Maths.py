@@ -48,7 +48,7 @@ def multipy(n1, n2):
 print(multipy(57,7))
 
 def devide(a,b):
-    return a%b
+    return a/b
 print(devide(3222,11))
 
 
